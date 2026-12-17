@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002107-A849-TilingATriangleWithNineteenCongruentTriangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "17860e0f3fb3333da90233031b3c22c9aae94f9ff40ef09f17e426a7d5b4113f",
+      "source": {
+        "revision": "359b28702a9973eb4ec2a48accae650450837db3",
+        "path": "README.md",
+        "sha256": "1ec098524b753adcb3e17cacfd5ff1ffaf64c2b8f630a0b29b5205e888061129",
+        "authors": [
+          "Michael Beeson"
+        ],
+        "locator": "Slide 17, A new theorem, the sentence asking whether a nineteen-tiling exists. Slide 9 defines a tiling.",
+        "prior_credit": "Beeson explicitly raised the nineteen-tile question in 2019. Beeson and Grigore Roșu rule out nineteen as a specialization of Theorem 42 of arXiv:2607.23453v4. Nineteen is prime, exceeds three, and has remainder three modulo four."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can a triangle in the Euclidean plane be cut into exactly $19$ mutually congruent triangles?",
+          "title": "Tiling a triangle with nineteen congruent triangles",
+          "value": "The exact tile count isolates Beeson’s existence question and gives a precise target for the later nonexistence result."
+        },
+        "zh": {
+          "statement": "欧氏平面中，是否存在一个可以恰好切成 $19$ 个彼此全等的小三角形的三角形？",
+          "title": "将三角形切成十九个全等三角形",
+          "value": "固定十九块这一条件使比森的存在性问题可以单独判定，也为后来文献中的不存在性结论提供了精确的形式化目标。"
+        }
+      }
+    }
+  }
 }
